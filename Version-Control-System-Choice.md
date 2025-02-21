@@ -24,18 +24,6 @@ After evaluating several version control systems, we decided to use **Git** beca
 
 ---
 
-## Alternative Version Control Systems Considered
-
-We also considered other systems, such as:
-
-- **SVN (Subversion):** A centralized version control system but lacks the flexibility of distributed workflows.
-- **Mercurial:** Similar to Git but not as widely adopted or integrated with GitHub.
-- **Perforce:** Used in large enterprises but overcomplicated for our project needs.
-
-After comparing these options, we determined that **Git** offers the best combination of performance, flexibility, and collaboration features.
-
----
-
 ## Conclusion
 
 By choosing **Git**, we ensure that our development process is **efficient, scalable, and well-documented**. It allows us to track code changes, collaborate effectively, and maintain a structured development workflow.
